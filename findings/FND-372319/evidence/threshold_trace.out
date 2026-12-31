@@ -1,0 +1,6 @@
+honest 2 real sigs (pk1+pk2, empty for pk4): threshold_reached=True
+signer1 alone + fabricated 1-byte for pk4: threshold_reached=True
+signer2 alone + fabricated 1-byte for pk4: threshold_reached=True
+no real sig, fabricated only for pk4: threshold_reached=False
+signer1 alone, empty for pk4: threshold_reached=False
+anyone: fabricated for pk4 + fabricated for pk1 (invalid): threshold_reached=False
